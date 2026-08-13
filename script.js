@@ -366,36 +366,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // IMAGE ERROR HANDLING
     // ==========================================
 
-    const images = document.querySelectorAll("img");
-
-
-    images.forEach((image) => {
-
-        image.addEventListener("error", () => {
-
-            image.style.display = "none";
-
-            const parent = image.parentElement;
-
-            if (parent) {
-
-                parent.style.background =
-                    "linear-gradient(135deg, #f3dce5, #fff5f8)";
-
-                parent.style.display = "flex";
-
-                parent.style.alignItems = "center";
-
-                parent.style.justifyContent = "center";
-
-                parent.innerHTML =
-                    '<span style="font-size:40px;">❤️</span>';
-
-            }
-
-        });
-
-    });
+    
 
 
     // ==========================================
